@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 bg-gradient-to-br from-black via-gray-900 to-zinc-800 text-white">
+    <div class="text-5xl font-bold text-center mt-6 text-yellow-500 tracking-wide">
+        S&B FOODS
+    </div>
+    </div>
+    <div class="nav flex justify-between items-center w-full px-5">
+
+        <div class="btns mt-5 flex gap-3 mt-[30px]">
+
+            <button class="py-3 px-8 bg-yellow-400 rounded-lg font-bold cursor-pointer hover:bg-yellow-500 transition"
+                id="all-btn">
+                All
+            </button>
+
+            <button class="py-3 px-8 bg-yellow-400 rounded-lg font-bold cursor-pointer hover:bg-yellow-500 transition"
+                id="breakfast-btn">
+                Break Fast
+            </button>
+
+            <button class="py-3 px-8 bg-yellow-400 rounded-lg font-bold cursor-pointer hover:bg-yellow-500 transition"
+                id="lunch-btn">
+                Lunch
+            </button>
+
+            <button class="py-3 px-8 bg-yellow-400 rounded-lg font-bold cursor-pointer hover:bg-yellow-500 transition"
+                id="beverages-btn">
+                Beverages
+            </button>
+
+            <button class="py-3 px-8 bg-yellow-400 rounded-lg font-bold cursor-pointer hover:bg-yellow-500 transition"
+                id="desert-btn">
+                Desert
+            </button>
+
+        </div>
+
+
+        <div class="search-sec mt-5 flex gap-3 items-center">
+
+            <input type="text" placeholder="Search Items..." class="border border-gray-400 h-[40px] w-[250px] rounded-lg pl-3 
+focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-yellow-500
+transition duration-200" id="input">
+
+            <button class="py-3 px-8 bg-yellow-400 rounded-lg font-bold cursor-pointer hover:bg-yellow-500 transition"
+                id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+    </div>
+    <div class="cardParent flex flex-wrap gap-6 justify-center mt-[30px]" id="card-parent">
+
+        <div class="w-[300px] bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden "> -->
+
+            <div class="h-[200px] w-full bg-gray-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiQq231csBaXFsLuDcKYWbOQxN2XuCfgVDHgh7f9hnqHgVgbEG3qioWWE&s=10"
+                    class="h-full w-full object-cover hover:scale-105 transition duration-300">
+            </div>
+
+
+            <div class="p-4">
+                <h3 class="font-bold text-xl text-gray-800">Biryani</h3>
+                <p class="text-sm text-gray-500 mt-1">Allah wali biryaniiii</p>
+
+                <div class="flex items-center justify-between mt-4">
+                    <button
+                        class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-5 rounded-full transition">
+                        Rs 250
+                    </button>
+
+                    <button class="text-sm font-semibold text-gray-600 hover:text-black">
+                        Add +
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+</body>
+
+<script src="app.js"></script>
+
+</html>
